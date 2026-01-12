@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monogamy vs. Polygamy: Isang Paghahambing 2026</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: linear-gradient(135deg, #1a2a6c, #b21f1f, #1a2a6c);
+            color: #fff;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            animation: fadeIn 1.5s ease-in-out;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-shadow: 0 0 10px rgba(255, 255, 255, 0.7);
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            color: #f0f0f0;
+        }
+        
+        .image-container {
+            display: flex;
+            justify-content: space-around;
+            margin: 30px 0;
+        }
+        
+        .image-box {
+            position: relative;
+            width: 45%;
+            overflow: hidden;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+        
+        .image-box img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: all 2s ease;
+            filter: hue-rotate(0deg) saturate(100%);
+        }
+        
+        .image-box:hover img {
+            filter: hue-rotate(180deg) saturate(150%);
+            transform: scale(1.05);
+        }
+        
+        .image-box::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            box-shadow: inset 0 0 30px rgba(255, 255, 255, 0);
+            transition: box-shadow 2s ease;
+        }
+        
+        .image-box:hover::after {
+            box-shadow: inset 0 0 30px rgba(255, 255, 255, 0.7);
+        }
+        
+        .image-caption {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            padding: 10px;
+            background: rgba(0, 0, 0, 0.7);
+            text-align: center;
+            font-weight: 500;
+        }
+        
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 30px 0;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(5px);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+        
+        .comparison-table th, .comparison-table td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .comparison-table th {
+            background: rgba(0, 0, 0, 0.3);
+            font-weight: 600;
+            font-size: 1.2rem;
+        }
+        
+        .comparison-table tr:last-child td {
+            border-bottom: none;
+        }
+        
+        .comparison-table tr:hover {
+            background: rgba(255, 255, 255, 0.1);
+        }
+        
+        .clickable {
+            cursor: pointer;
+            position: relative;
+            display: inline-block;
+            transition: all 0.3s ease;
+        }
+        
+        .clickable:hover {
+            color: #ffcc00;
+            text-shadow: 0 0 5px rgba(255, 204, 0, 0.7);
+        }
+        
+        .clickable:active {
+            transform: scale(0.95);
+        }
+        
+        .speaking {
+            animation: pulse 1s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { color: #fff; }
+            50% { color: #ffcc00; text-shadow: 0 0 10px rgba(255, 204, 0, 0.8); }
+            100% { color: #fff; }
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .controls {
+            text-align: center;
+            margin: 20px 0;
+        }
+        
+        .voice-selector {
+            padding: 10px 15px;
+            background: rgba(255, 255, 255, 0.2);
+            border: none;
+            border-radius: 5px;
+            color: #fff;
+            font-size: 1rem;
+            margin: 0 10px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .voice-selector:hover {
+            background: rgba(255, 255, 255, 0.3);
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.7);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Monogamy vs. Polygamy: Isang Paghahambing 2026</h1>
+            <p class="subtitle">Pagsusuri ng mga perspektibo mula sa Bibliya at kasaysayan</p>
+        </header>
+        
+        <div class="image-container">
+            <div class="image-box">
+                <img src="https://picsum.photos/seed/monogamy2026/600/400.jpg" alt="Monogamy">
+                <div class="image-caption">Monogamy</div>
+            </div>
+            <div class="image-box">
+                <img src="https://picsum.photos/seed/polygamy2026/600/400.jpg" alt="Polygamy">
+                <div class="image-caption">Polygamy</div>
+            </div>
+        </div>
+        
+        <div class="controls">
+            <select id="voiceSelect" class="voice-selector">
+                <option value="male">Lalaking Boses</option>
+                <option value="female">Babaeing Boses</option>
+            </select>
+        </div>
+        
+        <table class="comparison-table">
+            <thead>
+                <tr>
+                    <th>Aspekto</th>
+                    <th>Monogamy</th>
+                    <th>Polygamy</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><span class="clickable" data-text="Ang monogamy ay isang relasyon na kung saan ang isang tao ay may iisang asawa sa isang panahon.">Kahulugan</span></td>
+                    <td><span class="clickable" data-text="Isang asawa lamang ang pinapahintulutan.">Isang asawa lamang</span></td>
+                    <td><span class="clickable" data-text="Maramihang asawa ang pinapahintulutan.">Maramihang asawa</span></td>
+                </tr>
+                <tr>
+                    <td><span class="clickable" data-text="Suriin natin kung ano ang sinasabi ng Bibliya tungkol sa monogamy.">Biblikal na Batayan</span></td>
+                    <td><span class="clickable" data-text="Sa Genesis, lumikha si God ng isang lalaki at isang babae na magkasama. Ipinapakita ito sa paglikha kay Adam at Eva.">Adam at Eva (Genesis)</span></td>
+                    <td><span class="clickable" data-text="Maraming karakter sa Bibliya ang may maraming asawa tulad ni Abraham, Jacob, David, at Solomon.">Maraming karakter sa Bibliya</span></td>
+                </tr>
+                <tr>
+                    <td><span class="clickable" data-text="Ano ang mga batas sa Bibliya tungkol sa pag-aasawa?">Mga Batas</span></td>
+                    <td><span class="clickable" data-text="Ang monogamy ay karaniwang itinuturing na pamantayan sa karamihan ng mga Kristiyano na denominasyon ngayon.">Pamantayan sa karamihan ng denominasyon</span></td>
+                    <td><span class="clickable" data-text="Sa Lumang Tipan, may mga batas na nagpapahintulot sa polygamy tulad ng Exodus 22:16 at Deuteronomy 21:15-17.">Mga batas sa Lumang Tipan</span></td>
+                </tr>
+                <tr>
+                    <td><span class="clickable" data-text="Suriin natin ang mga halimbawa sa Bibliya.">Mga Halimbawa sa Bibliya</span></td>
+                    <td><span class="clickable" data-text="Si Noah at ang kanyang asawa, si Moises at Zipporah, at sina Priscilla at Aquila ay mga halimbawa ng monogamous na relasyon.">Noah, Moises, Priscilla at Aquila</span></td>
+                    <td><span class="clickable" data-text="Si Abraham kay Sarah at Hagar, si Jacob kay Leah at Rachel, at si David na may maraming asawa at concubines.">Abraham, Jacob, David, Solomon</span></td>
+                </tr>
+                <tr>
+                    <td><span class="clickable" data-text="Ano ang mga isyung karaniwang nauugnay sa bawat uri ng relasyon?">Mga Isyu</span></td>
+                    <td><span class="clickable" data-text="Ang monogamy ay nagbibigay ng pagkakaisa at malalim na koneksyon sa pagitan ng mag-asawa.">Pagkakaisa at malalim na koneksyon</span></td>
+                    <td><span class="clickable" data-text="Ayon sa komento, ang problema ay hindi sa bilang ng asawa kundi sa kung saan sila kinukuha at kung ano ang kanilang paniniwala.">Hindi bilang ng asawa ang problema</span></td>
+                </tr>
+                <tr>
+                    <td><span class="clickable" data-text="Ano ang sinasabi ng mga talata sa Bibliya na maaaring magbigay linaw?">Mga Kaugnay na Talata</span></td>
+                    <td><span class="clickable" data-text="Si Jesus ay gumamit ng parabula tungkol sa kasal sa Matthew 25 na nagpapakita ng isang bridegroom at mga virgins.">Matthew 25 (Parabola ng Sampung Birhen)</span></td>
+                    <td><span class="clickable" data-text="Sa 2 Samuel 12:8, sinabi ng God na ibinigay niya kay David ang kanyang mga asawa. Sa Deuteronomy 17:17, babala lamang laban sa sobrang dami.">2 Samuel 12:8, Deuteronomy 17:17</span></td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <div class="footer">
+            <p>© 2026 Monogamy vs. Polygamy Study. Ang impormasyon ay batay sa pagsusuri ng mga teksto sa Bibliya at mga komento.</p>
+        </div>
+    </div>
+
+    <script>
+        // Check if browser supports speech synthesis
+        if ('speechSynthesis' in window) {
+            // Load voices
+            let voices = [];
+            let maleVoice = null;
+            let femaleVoice = null;
+            
+            function loadVoices() {
+                voices = speechSynthesis.getVoices();
+                
+                // Find male and female voices (for Filipino/Tagalog if available)
+                maleVoice = voices.find(voice => voice.name.includes('Male') || voice.lang.includes('fil')) || voices[0];
+                femaleVoice = voices.find(voice => voice.name.includes('Female') || voice.name.includes('Google US English Female')) || voices[1];
+            }
+            
+            // Load voices when they're ready
+            speechSynthesis.onvoiceschanged = loadVoices;
+            loadVoices();
+            
+            // Get all clickable elements
+            const clickables = document.querySelectorAll('.clickable');
+            
+            // Add click event to each clickable element
+            clickables.forEach(element => {
+                element.addEventListener('click', function() {
+                    const text = this.getAttribute('data-text');
+                    const voiceType = document.getElementById('voiceSelect').value;
+                    
+                    // Cancel any ongoing speech
+                    speechSynthesis.cancel();
+                    
+                    // Create a new utterance
+                    const utterance = new SpeechSynthesisUtterance(text);
+                    
+                    // Set voice based on selection
+                    if (voiceType === 'male' && maleVoice) {
+                        utterance.voice = maleVoice;
+                    } else if (voiceType === 'female' && femaleVoice) {
+                        utterance.voice = femaleVoice;
+                    }
+                    
+                    // Set language to Filipino if available
+                    utterance.lang = 'fil-PH';
+                    utterance.rate = 0.9;
+                    utterance.pitch = 1;
+                    utterance.volume = 1;
+                    
+                    // Add speaking class for animation
+                    this.classList.add('speaking');
+                    
+                    // Remove speaking class when speech ends
+                    utterance.onend = () => {
+                        this.classList.remove('speaking');
+                    };
+                    
+                    // Speak the text
+                    speechSynthesis.speak(utterance);
+                });
+            });
+        } else {
+            console.log('Speech synthesis not supported');
+            // Fallback: display text in an alert
+            const clickables = document.querySelectorAll('.clickable');
+            clickables.forEach(element => {
+                element.addEventListener('click', function() {
+                    const text = this.getAttribute('data-text');
+                    alert(text);
+                });
+            });
+        }
+    </script>
+</body>
+</html>
